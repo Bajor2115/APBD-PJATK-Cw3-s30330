@@ -1,0 +1,6 @@
+@CW3_HostAddress = http://localhost:5296
+
+GET {{CW3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
